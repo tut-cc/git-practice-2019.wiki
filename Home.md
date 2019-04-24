@@ -1,1 +1,3 @@
-Welcome to the git-practice-2019 wiki!
+# このWikiについて
+## 概要
+　このページはGitのインストール、コマンド、初期設定についてまとめたページです。
