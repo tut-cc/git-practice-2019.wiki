@@ -6,9 +6,11 @@ Gitのインストール方法自体は調べたら出てくるので、割愛
 <br />
 ## Gitの設定
 インストールが終わったらGitの設定をする  
-1.ターミナルを開く  
-ターミナルorコマンドプロンプト
-2.ユーザの設定  
+### 1.ターミナルを開く  
+ターミナルorコマンドプロンプトを開く
+<br />  
+### 2.ユーザの設定  
+以下のコマンドを入力する
 ```
 git config --global user.name "First-name Family-name"
 git config --global user.email "username@example.com"
